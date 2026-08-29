@@ -11,6 +11,7 @@
 #include "ofxMidiMessage.h"
 
 #include "ofxMidi.h"
+#include <sstream>
 
 // -----------------------------------------------------------------------------
 ofxMidiMessage::ofxMidiMessage() {
